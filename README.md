@@ -29,18 +29,12 @@ python classify_ui.py
 ```
 
 The basic GUI discovers every `.pt` and `.pth` checkpoint in this folder and lets you switch or refresh the model list
-without editing code. It supports multiple videos, uses the SimpleVRPlayer master JSON by default, and shows command,
-log, timing, and stop controls. The FP8 file is an experimental calibration artifact and may not be usable as a
-standalone classifier head.
+without editing code. It supports multiple videos, uses the the SimpleVRPlayer master JSON by default, and shows command,
+log, timing, and stop controls. If SimpleVRPlayer is not installed it defaults to markers.json but you can enter any custom name or location you like.
 
 <img width="500" height="600" alt="Screenshot 2026-12-19 192959" src="https://github.com/user-attachments/assets/70ba858a-7b1a-4f5c-a23e-aa24c5334490" />
 
 ### Command line
-
-Fetch the file and load it with `torch.load(..., weights_only=True)`. The dict holds `head`, `mu`, `sd`, `classes`,
-`backbone`, `crop` (224x384), `dtype` (bfloat16), `lora` and `lora_scale`. The LoRA deltas are merged into the backbone's
-Linear layers (`W + scale * B @ A`), and the head is applied to `[CLS, mean]` features (centre crop averaged with
-its horizontal flip), standardised with `mu` / `sd`.
 
 By default, classifications are added to the Godot SimpleVRPlayer master library at
 `%APPDATA%\Godot\app_userdata\SimpleVRPlayer\vr_player_videos.json`. Existing player metadata, such as
