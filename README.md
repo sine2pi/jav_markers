@@ -3,17 +3,6 @@
 A classifier for vr videos. It labels the start of a new position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. 
 
-## Files
-
-| File |
-
-| `censored.pt` | LoRA (rank 16 on every Linear of the last 8 blocks) deltas for the backbone, plus the linear head, feature mean/std and class list (8.5 MB) |
-| `decensored.pt` | Decensored head: the same architecture and format, trained on demosaiced frames, for video that has no mosaic (see [Decensored head](#decensored-head)) (8.5 MB) |
-
-Use `censored` on mosaiced (censored) video and `decensored.pt` on video whose mosaic was
-already removed. 
-The backbone is not included. It is [`timm/vit_large_patch16_dinov3.lvd1689m`](https://huggingface.co/timm/vit_large_patch16_dinov3.lvd1689m)
-
 ## Usage
 
 ### GUI
