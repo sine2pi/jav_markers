@@ -1,23 +1,8 @@
----
-license: other
-license_name: dinov3-license
-license_link: https://ai.meta.com/resources/models-and-libraries/dinov3-license/
-base_model: timm/vit_large_patch16_dinov3.lvd1689m
-library_name: timm
-pipeline_tag: image-classification
-tags:
-  - image-classification
-  - lora
-  - video-frames
-  - not-for-all-audiences
-  - nsfw
----
+
 
 # JAV act classifier
 
-> **NSFW / 18+.** This model classifies adult video frames. Its class names are explicit. For adults only.
-
-An image classifier for single video frames. It labels a frame with one of 14 classes:
+A classifier for vr videos. It labels the beginning of a section/act/position until the next identified position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. Intended for adult vr videos with mosaics (or without).
 
 ## Files
