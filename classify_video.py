@@ -26,16 +26,16 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_BACKBONE = SCRIPT_DIR / "vit_large_patch16_dinov3.lvd1689m"
 DEFAULT_CHECKPOINT = SCRIPT_DIR / "frame_act_head.pt"
 APPDATA_DIR = os.environ.get("APPDATA")
-DEFAULT_OUTPUT = SCRIPT_DIR / "markers.json"
-# DEFAULT_OUTPUT = (
-#     Path(APPDATA_DIR)
-#     / "Godot"
-#     / "app_userdata"
-#     / "SimpleVRPlayer"
-#     / "vr_player_videos.json"
-#     if APPDATA_DIR
-#     else SCRIPT_DIR / "acts.json"
-# )
+
+DEFAULT_OUTPUT = (
+    Path(APPDATA_DIR)
+    / "Godot"
+    / "app_userdata"
+    / "SimpleVRPlayer"
+    / "vr_player_videos.json"
+    if APPDATA_DIR
+    else SCRIPT_DIR / "markers.json"
+)
 DEFAULT_EXCLUDED_LABELS = ("not_sex", "other", "3p")
 IMAGE_MEAN = torch.tensor((0.485, 0.456, 0.406), dtype=torch.float32)[:, None, None]
 IMAGE_STD = torch.tensor((0.229, 0.224, 0.225), dtype=torch.float32)[:, None, None]

@@ -164,7 +164,7 @@ class ClassifierApp:
         self.smooth_window_var = tk.StringVar(value="10")
         self.min_on_var = tk.StringVar(value="4")
         self.min_off_var = tk.StringVar(value="4")
-        self.min_segment_var = tk.StringVar(value="25")
+        self.min_segment_var = tk.StringVar(value="15")
         self.entry_threshold_var = tk.StringVar(value="0.6")
         self.exit_threshold_var = tk.StringVar(value="0.4")
         self.score_margin_var = tk.StringVar(value="0.05")
