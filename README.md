@@ -16,9 +16,8 @@ A classifier for vr videos. It labels the beginning of a section/act/position un
 Use `frame_act_head.pt` on mosaiced (censored) video and `frame_act_head_decensored.pt` on video whose mosaic was
 already removed. Each head is better on the kind of frame it was trained on.
 
-The backbone is **not** included. It is [`timm/vit_large_patch16_dinov3.lvd1689m`](https://huggingface.co/timm/vit_large_patch16_dinov3.lvd1689m)
-(DINOv3 ViT-L/16), downloaded separately; its license (the DINOv3 License) applies to the backbone and, as a
-derivative, you should read it before reusing these weights.
+The backbone is not included. It is [`timm/vit_large_patch16_dinov3.lvd1689m`](https://huggingface.co/timm/vit_large_patch16_dinov3.lvd1689m)
+(DINOv3 ViT-L/16), downloaded separately.
 
 ## Usage
 
