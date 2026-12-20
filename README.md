@@ -3,7 +3,7 @@
 A classifier for vr videos. It labels the start of a new position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. 
 
-These models are not perfect for example if the subject is standing while getting fingered it might get tagged as cowgirl or if the subject is shoving a tit in your face that might get tagged as a titjob.   
+These models are not perfect for example if the subject is standing while getting fingered it might get tagged as cowgirl or if the subject is shoving a tit in your face that might get tagged as a titjob. Both almost make sense though especially the titjob.
 
 ## Usage
 
