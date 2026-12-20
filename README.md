@@ -4,6 +4,112 @@
 
 A classifier for vr videos. It labels the beginning of a section/act/position until the next identified position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. Intended for adult vr videos with mosaics (or without).
+Example output:
+```
+{
+  "version": 1,
+  "videos": {
+    "DSVR-xxxx.mp4": {
+      "path": "G:/DSVR-xxxx.mp4",
+      "timeStamps": [
+        {
+          "name": "handjob",
+          "ts": 490.0
+        },
+        {
+          "name": "bj",
+          "ts": 660.0
+        },
+        {
+          "name": "handjob",
+          "ts": 720.0
+        },
+        {
+          "name": "handjob",
+          "ts": 915.0
+        },
+        {
+          "name": "bj",
+          "ts": 980.0
+        },
+        {
+          "name": "handjob",
+          "ts": 1020.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 1650.0
+        },
+        {
+          "name": "handjob",
+          "ts": 1825.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 1865.0
+        },
+        {
+          "name": "handjob",
+          "ts": 1945.0
+        },
+        {
+          "name": "titjob",
+          "ts": 2145.0
+        },
+        {
+          "name": "handjob",
+          "ts": 2185.0
+        },
+        {
+          "name": "bj",
+          "ts": 2330.0
+        },
+        {
+          "name": "handjob",
+          "ts": 2355.0
+        },
+        {
+          "name": "bj",
+          "ts": 2375.0
+        },
+        {
+          "name": "cunnilingus",
+          "ts": 2500.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 2590.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 2655.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 2810.0
+        },
+        {
+          "name": "doggy",
+          "ts": 3265.0
+        },
+        {
+          "name": "missionary",
+          "ts": 3445.0
+        },
+        {
+          "name": "fingering",
+          "ts": 3715.0
+        },
+        {
+          "name": "missionary",
+          "ts": 3730.0
+        }
+      ]
+    }
+  }
+}
+
+```
 
 ## Files
 
