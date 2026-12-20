@@ -1,6 +1,6 @@
 
 
-# JAV act classifier
+# JAV Markers
 
 A classifier for vr videos. It labels the beginning of a section/act/position until the next identified position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. Intended for adult vr videos with mosaics (or without).
