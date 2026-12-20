@@ -18,8 +18,7 @@ tags:
 > **NSFW / 18+.** This model classifies adult video frames. Its class names are explicit. For adults only.
 
 An image classifier for single video frames. It labels a frame with one of 14 classes:
-`bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. Intended for adult material you are legally
-allowed to hold and process.
+`bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. Intended for adult vr videos with mosaics (or without).
 
 ## Files
 
