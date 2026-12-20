@@ -3,7 +3,7 @@
 A classifier for vr videos. It labels the start of a new position with one of 14 classes:
 `bj, cowgirl, doggy, fingering, handjob, missionary, not_sex, other, side, standing, titjob, cunnilingus, 3p, footjob`. 
 
-These models are not perfect for example if the subject is standing while getting fingered it might get tagged as cowgirl or if the subject is shoving a tit in your face that might get tagged as a titjob. Both almost make sense though especially the titjob.
+These models are not perfect for example if the subject is standing while getting fingered it might get tagged as cowgirl or if the subject is shoving a tit in your face that might get tagged as a titjob. Almost makes sense especially the titjob.
 
 ## Usage
 
@@ -20,7 +20,52 @@ without editing code. It supports multiple videos, uses the SimpleVRPlayer maste
 log, timing, and stop controls. The FP8 file is an experimental calibration artifact and may not be usable as a
 standalone classifier head.
 
+<img width="750" height="750" alt="Screenshot 2026-12-19 233551" src="https://github.com/user-attachments/assets/0620fb89-0138-4515-9971-3ff8f67bf4bb" />
 
+
+Should create a json :
+
+```
+{
+  "version": 1,
+  "videos": {
+    "DSVR-xxx.mp4": {
+      "path": "G:/VR3/ScriptedVR/DSVR-xxxx.mp4",
+      "timeStamps": [
+        {
+          "name": "handjob",
+          "ts": 526.0
+        },
+        {
+          "name": "handjob",
+          "ts": 1925.0
+        },
+        {
+          "name": "bj",
+          "ts": 2330.0
+        },
+        {
+          "name": "cunnilingus",
+          "ts": 2478.0
+        },
+        {
+          "name": "cowgirl",
+          "ts": 2715.0
+        },
+        {
+          "name": "doggy",
+          "ts": 3264.0
+        },
+        {
+          "name": "missionary",
+          "ts": 3444.0
+        }
+      ]
+    }
+  }
+}
+
+```
 
 ### Command line
 
